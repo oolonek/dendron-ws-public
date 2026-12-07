@@ -36,7 +36,7 @@ sss
 
 ![[private.people.wim-hordijk]]
 
-![[dendron://mapp-dws-private/private.people.wim-hordijk]]
+![[dendron://mapp-dws-private-swl0RYAOYlAbU9zmdQGkT/private.people.wim-hordijk]]
 
 ![[dendron://mapp-dws-private/vault/private.people.wim-hordijk]]
 
